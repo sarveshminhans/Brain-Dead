@@ -1,0 +1,38 @@
+============================================================
+MovieLens Dataset - Summary Statistics
+============================================================
+
+
+Dataset Overview:
+----------------------------------------
+  Total Ratings: 100836
+  Unique Users: 610
+  Unique Movies: 9724
+  Total Tags: 3683
+  Date Range: 1996-03-29 18:36:55 to 2018-09-24 14:27:30
+
+Rating Statistics:
+----------------------------------------
+  Mean Rating: 3.5016
+  Median Rating: 3.5000
+  Std Dev: 1.0425
+  Min Rating: 0.5000
+  Max Rating: 5.0000
+
+User Activity:
+----------------------------------------
+  Mean Ratings per User: 165.3049
+  Median Ratings per User: 70.5000
+  Most Active User: 2698
+
+Movie Popularity:
+----------------------------------------
+  Mean Ratings per Movie: 10.3698
+  Median Ratings per Movie: 3.0000
+  Most Rated Movie: 329
+
+Data Quality:
+----------------------------------------
+  Matrix Sparsity: 0.9830
+  Missing Genres: 0
+  Movies with Tags: 1572
